@@ -16,14 +16,14 @@
     <style>
 
         :root {
-            /* Paleta temática de Marvel Ultimate Alliance */
-            --primary: #e4b95b;
-            --secondary: #34699b;
+            /* Paleta alterada para o tema do Marvel Ultimate Alliance */
+            --primary: #b36b00; /* Dourado */
+            --secondary: #0063c9; /* Azul */
             --bg-dark: #0d0d0d;
             --card-bg: #1a1a1a;
             --text-main: #f0f0f0;
             --text-dim: #a0a0a0;
-            --alert-color: #ffcc00;
+            --alert-color: #ffcc00; /* Cor do alerta de atualização */
         }
 
         * {
@@ -54,6 +54,7 @@
             position: relative;
             height: 95vh;
 
+            /* Lembre-se de alterar o nome da imagem de fundo aqui */
             background-image:
                 linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.90)),
                 url('print1.jpg');
@@ -96,9 +97,12 @@
             display: inline-block;
             background: #27ae60;
             color: white;
+
             padding: 8px 18px;
+
             border-radius: 50px;
             font-weight: bold;
+
             margin-bottom: 20px;
         }
 
@@ -122,7 +126,6 @@
         /* =========================
            ALERTA DE ATUALIZAÇÃO
         ========================= */
-
         .update-alert {
             background: var(--alert-color);
             color: #000;
@@ -136,7 +139,7 @@
             align-items: center;
             justify-content: center;
             gap: 15px;
-            box-shadow: 0 0 15px rgba(255,204,0,0.4);
+            box-shadow: 0 0 15px rgba(255, 204, 0, 0.4);
             animation: pulse-alert 2s infinite;
         }
 
@@ -145,17 +148,9 @@
         }
 
         @keyframes pulse-alert {
-            0% {
-                box-shadow: 0 0 0 0 rgba(255,204,0,0.6);
-            }
-
-            70% {
-                box-shadow: 0 0 0 15px rgba(255,204,0,0);
-            }
-
-            100% {
-                box-shadow: 0 0 0 0 rgba(255,204,0,0);
-            }
+            0% { box-shadow: 0 0 0 0 rgba(255, 204, 0, 0.6); }
+            70% { box-shadow: 0 0 0 15px rgba(255, 204, 0, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(255, 204, 0, 0); }
         }
 
         @media (max-width: 768px) {
@@ -186,7 +181,9 @@
             width: 100%;
             border-radius: 15px;
             border: 2px solid #333;
+
             transition: 0.3s;
+
             aspect-ratio: 16/9;
             object-fit: cover;
         }
@@ -224,8 +221,11 @@
             display: flex;
             align-items: center;
             gap: 15px;
+
             padding: 20px 25px;
+
             border-radius: 20px;
+
             margin-bottom: 30px;
         }
 
@@ -236,8 +236,6 @@
         .platform-header h3 {
             font-size: 1.8rem;
         }
-
-        /* Cores originais das plataformas */
 
         .ps3 {
             background: linear-gradient(90deg, #003087, #005eff);
@@ -253,23 +251,15 @@
             gap: 30px;
         }
 
-        /* Três cartões exclusivos do Xbox Clássico */
-
-        .download-grid-classic {
-            grid-template-columns: repeat(3, minmax(0, 1fr));
-        }
-
-        @media (min-width: 769px) and (max-width: 1050px) {
-            .download-grid-classic {
-                grid-template-columns: repeat(2, minmax(0, 1fr));
-            }
-        }
-
         .dl-card {
             background: var(--card-bg);
+
             border-radius: 20px;
+
             padding: 40px;
+
             border: 1px solid #2c2c2c;
+
             transition: 0.3s;
 
             display: flex;
@@ -280,6 +270,7 @@
         .dl-card:hover {
             transform: translateY(-10px);
             border-color: var(--primary);
+
             box-shadow: 0 10px 40px rgba(0,0,0,0.5);
         }
 
@@ -304,13 +295,19 @@
 
         .btn {
             display: block;
+
             margin-top: 25px;
+
             text-align: center;
             text-decoration: none;
+
             padding: 16px 25px;
+
             border-radius: 50px;
+
             font-weight: 900;
             text-transform: uppercase;
+
             transition: 0.3s;
         }
 
@@ -330,7 +327,7 @@
 
         .btn-full {
             background: var(--primary);
-            color: #111;
+            color: white;
         }
 
         .btn-full:hover {
@@ -343,20 +340,20 @@
         }
 
         .xbox-btn:hover {
-            background: #1db954;
+            background: #1db954; 
             color: #000;
         }
 
         .btn-hub {
             display: inline-block;
             margin-top: 30px;
-            background: rgba(255,255,255,0.1);
+            background: rgba(255, 255, 255, 0.1);
             color: #fff;
             padding: 12px 25px;
             border-radius: 50px;
             text-decoration: none;
             font-weight: bold;
-            border: 1px solid rgba(255,255,255,0.3);
+            border: 1px solid rgba(255, 255, 255, 0.3);
             transition: 0.3s;
             backdrop-filter: blur(5px);
         }
@@ -374,10 +371,15 @@
 
         .platform-info {
             background: #111;
+
             padding: 40px;
+
             border-radius: 20px;
+
             margin-top: 60px;
+
             border-left: 5px solid var(--primary);
+
             text-align: center;
         }
 
@@ -385,7 +387,9 @@
             display: flex;
             justify-content: center;
             gap: 30px;
+
             margin-top: 20px;
+
             flex-wrap: wrap;
         }
 
@@ -400,17 +404,24 @@
 
         .credits-section {
             background: #161616;
+
             padding: 50px;
+
             border-radius: 20px;
+
             margin-top: 70px;
+
             border: 1px solid #222;
+
             text-align: center;
         }
 
         .credits-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+
             gap: 30px;
+
             margin-top: 35px;
         }
 
@@ -434,16 +445,22 @@
         .footer-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+
             gap: 40px;
+
             padding: 70px 0;
+
             border-top: 1px solid #333;
+
             margin-top: 60px;
         }
 
         .contact-box a {
             display: block;
             margin: 12px 0;
+
             color: var(--primary);
+
             text-decoration: none;
         }
 
@@ -453,28 +470,41 @@
 
         .support-card {
             background: linear-gradient(135deg, #222, #111);
+
             padding: 30px;
+
             border-radius: 20px;
+
             border: 1px solid var(--primary);
+
             text-align: center;
         }
 
         .livepix-btn {
             display: inline-block;
+
             margin-top: 20px;
+
             background: white;
             color: black;
+
             padding: 12px 25px;
+
             border-radius: 10px;
+
             text-decoration: none;
             font-weight: bold;
         }
 
         footer {
             border-top: 1px solid #222;
+
             text-align: center;
+
             padding: 40px;
+
             color: #666;
+
             font-size: 0.9rem;
         }
 
@@ -519,7 +549,6 @@
                 transform: scale(0.8);
                 opacity: 0;
             }
-
             to {
                 transform: scale(1);
                 opacity: 1;
@@ -531,7 +560,6 @@
         ========================= */
 
         @media (max-width: 768px) {
-
             .hero {
                 height: auto;
                 padding: 120px 20px;
@@ -545,7 +573,6 @@
             .download-grid {
                 grid-template-columns: 1fr;
             }
-
         }
 
     </style>
@@ -577,9 +604,9 @@
                 para PlayStation 3, Xbox Clássico e Xbox 360.
             </p>
 
+            <!-- BOTÃO DO CATÁLOGO INSERIDO AQUI -->
             <a href="https://jeankasoki.github.io/traducoes/" class="btn-hub">
-                <i class="fas fa-gamepad"></i>
-                Ver Todas as Minhas Traduções
+                <i class="fas fa-gamepad"></i> Ver Todas as Minhas Traduções
             </a>
 
         </div>
@@ -590,8 +617,6 @@
 
     <div class="container">
 
-        <!-- ALERTA DE ATUALIZAÇÃO: inserir quando necessário -->
-
         <!-- GALERIA -->
 
         <h2 class="gallery-title">
@@ -601,6 +626,7 @@
 
         <div class="gallery">
 
+            <!-- Lembre-se de colocar as imagens do Marvel Ultimate Alliance na sua pasta e renomear os arquivos abaixo -->
             <img src="print1.jpg" alt="Captura 1">
             <img src="print2.jpg" alt="Captura 2">
             <img src="print3.jpg" alt="Captura 3">
@@ -619,14 +645,12 @@
             </h2>
 
             <p class="download-subtitle">
-                Arquivos de PlayStation 3 em formato PASTA (JB Folder),
-                Xbox Clássico em formato PASTA (XBE) ou .XISO
-                e Xbox 360 em formato .XEX.
+                Arquivos de PS3 hospedados no Mediafire em formato PASTA (JB Folder),
+                de Xbox Clássico em formato PASTA (XBE) ou .XISO
+                e de Xbox 360 no Mediafire em formato .XEX
             </p>
 
-            <!-- =========================
-                 PLAYSTATION 3
-            ========================= -->
+            <!-- PS3 -->
 
             <div class="platform-download">
 
@@ -637,12 +661,9 @@
 
                 <div class="download-grid">
 
-                    <!-- APENAS A TRADUÇÃO -->
-
                     <div class="dl-card">
 
                         <div>
-
                             <i class="fas fa-file-medical"
                                style="color:var(--secondary);"></i>
 
@@ -655,16 +676,16 @@
                                 Substitua a pasta <b>PS3_GAME</b>
                                 na raiz do seu jogo.
                             </p>
-
                         </div>
 
-                        <a href="#LINK_PS3_PATCH_OPCAO_1"
+                        <!-- Atualize o link do href -->
+                        <a href=""
                            class="btn btn-patch"
                            target="_blank">
                             Baixar Patch - OPÇÃO 1
                         </a>
 
-                        <a href="#LINK_PS3_PATCH_OPCAO_2"
+                        <a href=""
                            class="btn btn-patch"
                            target="_blank">
                             Baixar Patch - OPÇÃO 2
@@ -672,33 +693,31 @@
 
                     </div>
 
-                    <!-- JOGO COMPLETO -->
-
                     <div class="dl-card">
 
                         <div>
-
                             <i class="fas fa-box-open"
                                style="color:var(--primary);"></i>
 
                             <h3>Jogo Completo</h3>
 
                             <p>
-                                Versão completa já com a tradução embutida.
+                                Versão completa
+                                já com a tradução embutida.
 
                                 Ideal para quem quer baixar
                                 e jogar imediatamente.
                             </p>
-
                         </div>
 
-                        <a href="#LINK_PS3_FULL_OPCAO_1"
+                        <!-- Atualize o link do href -->
+                        <a href=""
                            class="btn btn-full"
                            target="_blank">
-                            Baixar Jogo Full - OPÇÃO 1
+                            Baixar Jogo Full - OPÇÃO 1 
                         </a>
 
-                        <a href="#LINK_PS3_FULL_OPCAO_2"
+                        <a href=""
                            class="btn btn-full"
                            target="_blank">
                             Baixar Jogo Full - OPÇÃO 2
@@ -710,9 +729,7 @@
 
             </div>
 
-            <!-- =========================
-                 XBOX CLÁSSICO
-            ========================= -->
+            <!-- XBOX CLÁSSICO -->
 
             <div class="platform-download">
 
@@ -721,14 +738,11 @@
                     <h3>Versão Xbox Clássico</h3>
                 </div>
 
-                <div class="download-grid download-grid-classic">
-
-                    <!-- APENAS A TRADUÇÃO -->
+                <div class="download-grid">
 
                     <div class="dl-card">
 
                         <div>
-
                             <i class="fas fa-file-medical"
                                style="color:var(--secondary);"></i>
 
@@ -741,16 +755,16 @@
                                 Substitua os arquivos correspondentes
                                 na pasta do seu jogo.
                             </p>
-
                         </div>
 
-                        <a href="#LINK_XBOX_CLASSICO_PATCH_OPCAO_1"
+                        <!-- Atualize o link do href -->
+                        <a href=""
                            class="btn btn-patch"
                            target="_blank">
                             Baixar Patch - OPÇÃO 1
                         </a>
 
-                        <a href="#LINK_XBOX_CLASSICO_PATCH_OPCAO_2"
+                        <a href=""
                            class="btn btn-patch"
                            target="_blank">
                             Baixar Patch - OPÇÃO 2
@@ -758,12 +772,9 @@
 
                     </div>
 
-                    <!-- JOGO COMPLETO EM PASTA -->
-
                     <div class="dl-card">
 
                         <div>
-
                             <i class="fas fa-box-open"
                                style="color:var(--primary);"></i>
 
@@ -773,18 +784,19 @@
                                 Versão completa em formato PASTA,
                                 já com a tradução embutida.
 
-                                Execute o arquivo <b>default.xbe</b>.
+                                Ideal para quem quer baixar
+                                e jogar imediatamente.
                             </p>
-
                         </div>
 
-                        <a href="#LINK_XBOX_CLASSICO_FULL_PASTA_OPCAO_1"
+                        <!-- Atualize o link do href -->
+                        <a href=""
                            class="btn btn-full"
                            target="_blank">
-                            Baixar Jogo Full - OPÇÃO 1
+                            Baixar Jogo Full - OPÇÃO 1 
                         </a>
 
-                        <a href="#LINK_XBOX_CLASSICO_FULL_PASTA_OPCAO_2"
+                        <a href=""
                            class="btn btn-full"
                            target="_blank">
                             Baixar Jogo Full - OPÇÃO 2
@@ -792,12 +804,9 @@
 
                     </div>
 
-                    <!-- JOGO COMPLETO EM XISO -->
-
                     <div class="dl-card">
 
                         <div>
-
                             <i class="fas fa-compact-disc"
                                style="color:var(--primary);"></i>
 
@@ -807,19 +816,19 @@
                                 Versão completa em formato <b>.XISO</b>,
                                 já com a tradução embutida.
 
-                                Para uso em sistemas compatíveis com
-                                imagens de disco, como o Xemu.
+                                Ideal para quem quer jogar
+                                no emulador Xemu.
                             </p>
-
                         </div>
 
-                        <a href="#LINK_XBOX_CLASSICO_FULL_XISO_OPCAO_1"
+                        <!-- Atualize o link do href -->
+                        <a href=""
                            class="btn btn-full"
                            target="_blank">
                             Baixar Jogo .XISO - OPÇÃO 1
                         </a>
 
-                        <a href="#LINK_XBOX_CLASSICO_FULL_XISO_OPCAO_2"
+                        <a href=""
                            class="btn btn-full"
                            target="_blank">
                             Baixar Jogo .XISO - OPÇÃO 2
@@ -831,9 +840,7 @@
 
             </div>
 
-            <!-- =========================
-                 XBOX 360
-            ========================= -->
+            <!-- XBOX -->
 
             <div class="platform-download">
 
@@ -847,7 +854,6 @@
                     <div class="dl-card">
 
                         <div>
-
                             <i class="fas fa-file-download"
                                style="color:#32cd32;"></i>
 
@@ -859,10 +865,10 @@
 
                                 Compatível com consoles desbloqueados.
                             </p>
-
                         </div>
 
-                        <a href="#LINK_XBOX360_TOKYO_GAMES"
+                        <!-- Atualize o link do href da Tokyo Games -->
+                        <a href=""
                            class="btn xbox-btn"
                            target="_blank">
                             Acessar Página
@@ -876,9 +882,7 @@
 
         </section>
 
-        <!-- =========================
-             INFORMAÇÕES
-        ========================= -->
+        <!-- INFO -->
 
         <div class="platform-info">
 
@@ -918,9 +922,7 @@
 
         </div>
 
-        <!-- =========================
-             CRÉDITOS
-        ========================= -->
+        <!-- CRÉDITOS -->
 
         <div class="credits-section">
 
@@ -955,9 +957,7 @@
 
         </div>
 
-        <!-- =========================
-             FOOTER
-        ========================= -->
+        <!-- FOOTER -->
 
         <div class="footer-grid">
 
@@ -1034,45 +1034,26 @@
 
     <!-- MODAL DE IMAGEM -->
 
-    <div class="image-modal" id="imageModal">
+<div class="image-modal" id="imageModal">
+    <span class="close-modal">&times;</span>
+    <img class="modal-content" id="modalImage">
+</div>
 
-        <span class="close-modal">&times;</span>
-        <img class="modal-content" id="modalImage">
+<script>
+    const modal = document.getElementById("imageModal");
+    const modalImg = document.getElementById("modalImage");
 
-    </div>
-
-    <script>
-
-        // Impede a abertura dos links provisórios.
-        // Substitua os href="#LINK_..." pelos links definitivos.
-
-        document.querySelectorAll('a[href^="#LINK_"]').forEach(link => {
-            link.addEventListener("click", event => {
-                event.preventDefault();
-            });
+    document.querySelectorAll(".gallery img").forEach(img => {
+        img.addEventListener("click", () => {
+            modal.style.display = "flex";
+            modalImg.src = img.src;
         });
+    });
 
-        const modal = document.getElementById("imageModal");
-        const modalImg = document.getElementById("modalImage");
-
-        document.querySelectorAll(".gallery img").forEach(img => {
-
-            img.addEventListener("click", () => {
-
-                modal.style.display = "flex";
-                modalImg.src = img.src;
-
-            });
-
-        });
-
-        modal.addEventListener("click", () => {
-
-            modal.style.display = "none";
-
-        });
-
-    </script>
+    modal.addEventListener("click", () => {
+        modal.style.display = "none";
+    });
+</script>
 
 </body>
 </html>

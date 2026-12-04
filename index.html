@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Marvel Ultimate Alliance | Tradução PT-BR</title>
+    <title>Marvel Ultimate Alliance Gold Edition| Tradução PT-BR</title>
 
     <link rel="stylesheet"
           href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
@@ -17,8 +17,8 @@
 
         :root {
             /* Paleta alterada para o tema do Marvel Ultimate Alliance */
-            --primary: #b36b00; /* Dourado */
-            --secondary: #0063c9; /* Azul */
+            --primary: #d4af37; /* Dourado metálico */
+            --secondary: #a51f32; /* Vermelho Marvel */
             --bg-dark: #0d0d0d;
             --card-bg: #1a1a1a;
             --text-main: #f0f0f0;
@@ -245,6 +245,12 @@
             background: linear-gradient(90deg, #107c10, #1db954);
         }
 
+        .xbox-classic .platform-header {
+            background: #000000;
+            color: #43B02A;
+            border: 1px solid #43B02A;
+        }
+
         .download-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
@@ -289,6 +295,14 @@
             line-height: 1.7;
         }
 
+        .xbox-classic .dl-card > div {
+            flex: 1;
+        }
+
+        .xbox-classic .dl-card:hover {
+            border-color: #43B02A;
+        }
+
         /* =========================
            BUTTONS
         ========================= */
@@ -327,7 +341,7 @@
 
         .btn-full {
             background: var(--primary);
-            color: white;
+            color: #000;
         }
 
         .btn-full:hover {
@@ -342,6 +356,20 @@
         .xbox-btn:hover {
             background: #1db954; 
             color: #000;
+        }
+
+        .xbox-classic .btn {
+            background: #43B02A;
+            color: #000000;
+            padding: 16px 12px;
+            letter-spacing: normal;
+            transition: background-color 0.3s, filter 0.3s;
+        }
+
+        .xbox-classic .btn:hover {
+            background: #55cc35;
+            color: #000000;
+            letter-spacing: normal;
         }
 
         .btn-hub {
@@ -731,9 +759,9 @@
 
             <!-- XBOX CLÁSSICO -->
 
-            <div class="platform-download">
+            <div class="platform-download xbox-classic">
 
-                <div class="platform-header xbox">
+                <div class="platform-header">
                     <i class="fab fa-xbox"></i>
                     <h3>Versão Xbox Clássico</h3>
                 </div>
@@ -744,7 +772,7 @@
 
                         <div>
                             <i class="fas fa-file-medical"
-                               style="color:var(--secondary);"></i>
+                               style="color:#43B02A;"></i>
 
                             <h3>Apenas a Tradução</h3>
 
@@ -776,7 +804,7 @@
 
                         <div>
                             <i class="fas fa-box-open"
-                               style="color:var(--primary);"></i>
+                               style="color:#43B02A;"></i>
 
                             <h3>Jogo Completo (Pasta)</h3>
 
@@ -808,7 +836,7 @@
 
                         <div>
                             <i class="fas fa-compact-disc"
-                               style="color:var(--primary);"></i>
+                               style="color:#43B02A;"></i>
 
                             <h3>Jogo Completo (.XISO)</h3>
 

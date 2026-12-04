@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Marvel Ultimate Alliance Gold Edition| Tradução PT-BR</title>
+    <title>Marvel Ultimate Alliance Gold Edition | Tradução PT-BR</title>
 
     <link rel="stylesheet"
           href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
@@ -91,6 +91,9 @@
 
         .main-title span {
             color: var(--primary);
+            display: block;
+            font-size: clamp(1.5rem, 4vw, 2.5rem);
+            margin-top: 10px;
         }
 
         .status-badge {
@@ -341,7 +344,7 @@
 
         .btn-full {
             background: var(--primary);
-            color: white;
+            color: #000;
         }
 
         .btn-full:hover {
@@ -358,17 +361,30 @@
             color: #000;
         }
 
-        .xbox-classic .btn {
+        .xbox-classic .btn-patch {
+            background: #1a1a1a;
+            color: #43B02A;
+            border: 2px solid #43B02A;
+            padding: 14px 12px;
+            letter-spacing: normal;
+        }
+
+        .xbox-classic .btn-patch:hover {
             background: #43B02A;
-            color: white;
+            color: #000;
+            letter-spacing: normal;
+        }
+
+        .xbox-classic .btn-full {
+            background: #43B02A;
+            color: #000;
             padding: 16px 12px;
             letter-spacing: normal;
-            transition: background-color 0.3s, color 0.3s, filter 0.3s;
         }
-        
-        .xbox-classic .btn:hover {
+
+        .xbox-classic .btn-full:hover {
             background: #55cc35;
-            color: #000000;
+            color: #000;
             letter-spacing: normal;
         }
 
@@ -621,7 +637,7 @@
             <h1 class="main-title">
                 MARVEL<br>
                 ULTIMATE ALLIANCE
-                <span>GOLDEN EDITION</span>
+                <span>GOLD EDITION</span>
             </h1>
 
             <div class="status-badge">
@@ -944,7 +960,7 @@
 
                 <span>
                     <i class="fas fa-desktop"></i>
-                    RPCS3, XEMU & XENIA MANAGER (PC)
+                    RPCS3, XEMU & XENIA (PC)
                 </span>
 
             </div>
